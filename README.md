@@ -18,6 +18,10 @@ M.S. Computer Science, Clarkson University ('26) · Open to DevOps, SRE, Cloud a
 
 ## 🚀 Featured projects & active builds
 
+**[OpsPulse — IT Asset Inventory & Infrastructure Monitoring](https://github.com/mrchandrabhan/OpsPulse)** · [Live demo](https://opspulse-demo.onrender.com)
+DevOps capstone built and run like a production service: FastAPI + PostgreSQL monitoring app with auto-opening incidents, a 7-container stack (Nginx, Prometheus, Alertmanager, Grafana), Kubernetes manifests, and a GitHub Actions pipeline with Trivy scanning and Terraform + Ansible CD to AWS via OIDC. Includes Bash/PowerShell admin tooling and incident/DR runbooks.
+`Terraform` `Ansible` `AWS` `Docker` `Kubernetes` `GitHub Actions` `Prometheus` `Grafana`
+
 **[Nexus AI — Enterprise AI Intelligence & Governance](https://github.com/mrchandrabhan/Nexus-AI)** · *In progress*
 Enterprise workspace that reuses the existing Agentic RAG engine through a FastAPI adapter. Nexus proxies document uploads and grounded questions, then displays page-level citations and the agent trace. Next: identity, workspace RBAC, scoped retrieval, controlled tools, human approvals and audit events.
 `Python` `FastAPI` `Next.js` `LangGraph` `FAISS` `AI Governance`
@@ -41,6 +45,7 @@ DevSecOps contributor for the Saayam For All nonprofit since Aug 2026.
 
 **Cloud & IaC**
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
 
@@ -54,6 +59,9 @@ DevSecOps contributor for the Saayam For All nonprofit since Aug 2026.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 
 **Languages & Frameworks**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
